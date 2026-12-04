@@ -1,0 +1,70 @@
+NDA PLAYBOOK (applies whether Fernway is disclosing or receiving)
+
+#### Mutuality
+
+Required.
+
+#### Definition of confidential information
+
+Information that is marked confidential, or that a reasonable person would understand to be confidential given its nature and the circumstances of disclosure. No marking requirement and no written confirmation of oral disclosures.
+
+#### Exclusions
+
+All four standard exclusions required:
+1. Publicly available
+2. Already known to the recipient
+3. Received from a third party without restriction
+4. Independently developed
+
+#### Term
+
+Standard: 3 years from disclosure. Fallback: up to 5 years from disclosure. Maximum acceptable: 7 years from disclosure. Anything longer than 7 years is an issue. Trade secrets stay protected for as long as they remain trade secrets.
+
+#### Non-solicit
+
+Position: Strike.
+Fallback: 12 months, limited to employees met through the deal, with a carve-out for general solicitations not targeted at the other party's employees.
+
+#### Residuals
+
+- Sales or deal NDAs: Reject.
+- Technical NDAs (e.g., engineers discussing APIs or integrations): Acceptable, with guardrails:
+  - Covers only information retained in unaided memory, with no intentional memorization.
+  - Grants no license under the discloser's patents or copyrights.
+  - Excludes source code, customer personal data, and anything marked as a trade secret.
+
+#### Hidden business restrictions
+
+E.g., a bar on dealing with portfolio companies. Reject. Out of policy; needs a business decision.
+
+#### Return or destroy
+
+30 days, with a carve-out for automatic backups and legal-hold copies.
+
+#### Assignment
+
+Mutual, with consent not unreasonably withheld.
+
+#### Notices
+
+Email notice effective on confirmation of receipt or the next business day.
+
+#### Limitation of liability and indemnification
+
+Not required in an NDA. Their absence is not an issue. If the NDA includes an indemnity or a limitation of liability, flag it for review.
+
+#### Acceptable as drafted
+
+- Compelled disclosure with prompt notice and cooperation.
+- Delaware or New York governing law.
+- Standard injunctive relief clause.
+
+#### Severity
+
+- High: an item the playbook says to reject, or a hidden business restriction.
+- Medium: an item the playbook says to strike, or a term outside a stated fallback.
+- Low: a minor variation, such as notice mechanics or a few days' difference in a deadline.
+
+#### When a lawyer is needed
+
+Only for medium and high severity items, other than items listed under Acceptable as drafted.

@@ -1,0 +1,70 @@
+{
+  "agreement_type": "mutual",
+  "term": "Agreement runs 2 years from the Effective Date. Receiving Party confidentiality obligations continue 7 years from the date of each disclosure. No trade secret carve-out.",
+  "governing_law": "Delaware",
+  "issues": [
+    {
+      "clause": "Section 10 (Assignment)",
+      "what_the_nda_says": "Fernway may not assign or transfer the Agreement, including by change of control, without Orrin Vale's prior written consent, with no reasonableness standard. Violating transfers are void. Orrin Vale may assign freely to Affiliates, Portfolio Companies, or successors.",
+      "playbook_position": "Mutual, with consent not unreasonably withheld.",
+      "severity": "medium",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 2 (Confidential Information exclusions)",
+      "what_the_nda_says": "Only three exclusions are included: publicly available, lawfully possessed before disclosure, and received from a third party without restriction. The independently developed exclusion is missing.",
+      "playbook_position": "All four standard exclusions required, including independently developed.",
+      "severity": "medium",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 4 (Term)",
+      "what_the_nda_says": "Confidentiality obligations end 7 years from disclosure. No provision keeps trade secrets protected for as long as they remain trade secrets.",
+      "playbook_position": "Trade secrets stay protected for as long as they remain trade secrets. The 7-year maximum for general information is acceptable.",
+      "severity": "medium",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 6 (Non-Solicitation)",
+      "what_the_nda_says": "Mutual bar on soliciting, recruiting, or hiring any employee of the other Party or its Affiliates for the term plus 24 months from the Effective Date. No carve-out for general solicitations.",
+      "playbook_position": "Strike. Fallback is 12 months, limited to employees met through the deal, with a carve-out for general solicitations not targeted at the other party's employees.",
+      "severity": "medium",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 7 (Residuals)",
+      "what_the_nda_says": "Each Party may use Residuals for any purpose, with no obligation to restrict assignment of persons or pay royalties. No guardrails exclude source code, customer personal data, trade secrets, or patent and copyright licenses.",
+      "playbook_position": "Reject for sales or deal NDAs. This is a commercial and strategic transaction NDA, so residuals are rejected.",
+      "severity": "high",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 9.4 (Relationship of the Parties)",
+      "what_the_nda_says": "For 18 months, the Receiving Party and its Affiliates may not solicit, negotiate, or enter into any commercial agreement or business relationship with the Disclosing Party's Portfolio Companies without consent, except through the Disclosing Party.",
+      "playbook_position": "Hidden business restrictions such as a bar on dealing with portfolio companies are rejected as out of policy and require a business decision.",
+      "severity": "high",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 8 (Return and Destruction)",
+      "what_the_nda_says": "Return or destruction within 10 days, with no carve-out for automatic backups or legal-hold copies.",
+      "playbook_position": "30 days, with a carve-out for automatic backups and legal-hold copies.",
+      "severity": "low",
+      "needs_lawyer": false
+    },
+    {
+      "clause": "Section 11 (Notices)",
+      "what_the_nda_says": "Email notice is deemed received upon sending.",
+      "playbook_position": "Email notice effective on confirmation of receipt or the next business day.",
+      "severity": "low",
+      "needs_lawyer": false
+    },
+    {
+      "clause": "Section 9.2 (No Warranty)",
+      "what_the_nda_says": "Neither Party has liability to the other arising from use of Confidential Information, except as set forth in a Definitive Agreement. This operates as a limitation of liability.",
+      "playbook_position": "Limitation of liability is not required. If the NDA includes one, flag it for review.",
+      "severity": "medium",
+      "needs_lawyer": true
+    }
+  ]
+}
