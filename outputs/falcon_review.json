@@ -1,70 +1,77 @@
 {
   "agreement_type": "mutual",
-  "term": "Agreement runs 2 years from the Effective Date. Receiving Party confidentiality obligations continue 7 years from the date of each disclosure. No trade secret carve-out.",
+  "term": "Agreement runs 2 years from the Effective Date; each Receiving Party's confidentiality obligations continue for 7 years from the date of each disclosure",
   "governing_law": "Delaware",
   "issues": [
     {
-      "clause": "Section 10 (Assignment)",
-      "what_the_nda_says": "Fernway may not assign or transfer the Agreement, including by change of control, without Orrin Vale's prior written consent, with no reasonableness standard. Violating transfers are void. Orrin Vale may assign freely to Affiliates, Portfolio Companies, or successors.",
-      "playbook_position": "Mutual, with consent not unreasonably withheld.",
+      "clause": "Section 4 (Term) - confidentiality survival period",
+      "what_the_nda_says": "Receiving Party's confidentiality obligations continue for 7 years from the date of disclosure, after the 2-year agreement term ends.",
+      "playbook_position": "Standard is 3 years from disclosure. More than 3 up to 5 years is an acceptable low-severity fallback. More than 5 up to 7 years is medium severity and needs a lawyer. More than 7 years is high severity and must be rejected. 7 years falls in the medium band.",
       "severity": "medium",
       "needs_lawyer": true
     },
     {
-      "clause": "Section 2 (Confidential Information exclusions)",
-      "what_the_nda_says": "Only three exclusions are included: publicly available, lawfully possessed before disclosure, and received from a third party without restriction. The independently developed exclusion is missing.",
-      "playbook_position": "All four standard exclusions required, including independently developed.",
+      "clause": "Section 4 (Term) - trade secret protection",
+      "what_the_nda_says": "All Confidential Information, including trade secrets, is protected only for 7 years from disclosure. Nothing extends protection for trade secrets while they remain trade secrets.",
+      "playbook_position": "Trade secrets must stay protected for as long as they remain trade secrets. Letting trade-secret protection end with the term is a separate medium-severity issue that needs a lawyer.",
       "severity": "medium",
       "needs_lawyer": true
     },
     {
-      "clause": "Section 4 (Term)",
-      "what_the_nda_says": "Confidentiality obligations end 7 years from disclosure. No provision keeps trade secrets protected for as long as they remain trade secrets.",
-      "playbook_position": "Trade secrets stay protected for as long as they remain trade secrets. The 7-year maximum for general information is acceptable.",
+      "clause": "Section 2 (Confidential Information) - exclusions",
+      "what_the_nda_says": "Exclusions cover (a) public availability, (b) prior lawful possession, and (c) receipt from a third party on a non-confidential basis. There is no independent development exclusion.",
+      "playbook_position": "All four standard exclusions are required, including independently developed information.",
       "severity": "medium",
       "needs_lawyer": true
     },
     {
       "clause": "Section 6 (Non-Solicitation)",
-      "what_the_nda_says": "Mutual bar on soliciting, recruiting, or hiring any employee of the other Party or its Affiliates for the term plus 24 months from the Effective Date. No carve-out for general solicitations.",
-      "playbook_position": "Strike. Fallback is 12 months, limited to employees met through the deal, with a carve-out for general solicitations not targeted at the other party's employees.",
+      "what_the_nda_says": "Mutual non-solicit and no-hire of any employee of the other Party or its Affiliates, running during the term and 24 months after the Effective Date. No carve-out for general solicitations and no limit to employees met through the deal.",
+      "playbook_position": "Position is to strike the non-solicit. Fallback is 12 months, limited to employees met through the deal, with a carve-out for general solicitations not targeted at the other party's employees. The NDA is outside the fallback, so this is a medium-severity strike item.",
       "severity": "medium",
       "needs_lawyer": true
     },
     {
       "clause": "Section 7 (Residuals)",
-      "what_the_nda_says": "Each Party may use Residuals for any purpose, with no obligation to restrict assignment of persons or pay royalties. No guardrails exclude source code, customer personal data, trade secrets, or patent and copyright licenses.",
-      "playbook_position": "Reject for sales or deal NDAs. This is a commercial and strategic transaction NDA, so residuals are rejected.",
-      "severity": "high",
-      "needs_lawyer": true
-    },
-    {
-      "clause": "Section 9.4 (Relationship of the Parties)",
-      "what_the_nda_says": "For 18 months, the Receiving Party and its Affiliates may not solicit, negotiate, or enter into any commercial agreement or business relationship with the Disclosing Party's Portfolio Companies without consent, except through the Disclosing Party.",
-      "playbook_position": "Hidden business restrictions such as a bar on dealing with portfolio companies are rejected as out of policy and require a business decision.",
+      "what_the_nda_says": "Each Party and its Representatives may use Residuals for any purpose, with no obligation to restrict assignment of persons and no royalties. There are no guardrails excluding source code, customer personal data, or trade secrets. The deal covers a commercial and strategic transaction, not a technical-only NDA.",
+      "playbook_position": "Residuals clauses are rejected in sales or deal NDAs. Technical NDAs are acceptable only with guardrails: unaided memory only, no patent or copyright license, and exclusion of source code, customer personal data, and trade secrets. This is a deal NDA, so the clause is rejected.",
       "severity": "high",
       "needs_lawyer": true
     },
     {
       "clause": "Section 8 (Return and Destruction)",
-      "what_the_nda_says": "Return or destruction within 10 days, with no carve-out for automatic backups or legal-hold copies.",
-      "playbook_position": "30 days, with a carve-out for automatic backups and legal-hold copies.",
-      "severity": "low",
-      "needs_lawyer": false
+      "what_the_nda_says": "Within 10 days after request or expiration, all Confidential Information must be returned or destroyed, including electronic copies, with no carve-out for automatic backups or legal-hold copies.",
+      "playbook_position": "Standard is 30 days with a carve-out for automatic backups and legal-hold copies. No carve-out is medium severity and needs a lawyer. A shorter deadline alone with the carve-out in place is only low severity.",
+      "severity": "medium",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 9.4 (Relationship of the Parties) - portfolio company restriction",
+      "what_the_nda_says": "For 18 months, the Receiving Party and its Affiliates may not solicit, negotiate or enter into any commercial agreement or business relationship with any Portfolio Company of the Disclosing Party without consent, other than through the Disclosing Party.",
+      "playbook_position": "Hidden business restrictions, such as a bar on dealing with portfolio companies, are rejected as out of policy and require a business decision. This is high severity.",
+      "severity": "high",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 10 (Assignment)",
+      "what_the_nda_says": "Fernway may not assign or transfer the Agreement, including by change of control, without Orrin Vale's prior written consent, and any violation is void. Orrin Vale may assign freely to Affiliates, Portfolio Companies, or a successor without consent.",
+      "playbook_position": "Mutuality is required, and assignment is to be mutual with consent not unreasonably withheld. This clause is one-way in Orrin Vale's favor, with no reasonableness standard for Fernway's consent.",
+      "severity": "high",
+      "needs_lawyer": true
+    },
+    {
+      "clause": "Section 9.2 (No Warranty) - liability disclaimer",
+      "what_the_nda_says": "Neither Party has any liability to the other or its Representatives arising from use of Confidential Information, except as set out in a Definitive Agreement.",
+      "playbook_position": "Limitation of liability and indemnification are not required in an NDA. If an NDA includes either, that is medium severity and needs a lawyer.",
+      "severity": "medium",
+      "needs_lawyer": true
     },
     {
       "clause": "Section 11 (Notices)",
       "what_the_nda_says": "Email notice is deemed received upon sending.",
-      "playbook_position": "Email notice effective on confirmation of receipt or the next business day.",
+      "playbook_position": "Email notice should be effective on confirmation of receipt or the next business day. Deemed receipt on sending is a minor notice-mechanics variation.",
       "severity": "low",
       "needs_lawyer": false
-    },
-    {
-      "clause": "Section 9.2 (No Warranty)",
-      "what_the_nda_says": "Neither Party has liability to the other arising from use of Confidential Information, except as set forth in a Definitive Agreement. This operates as a limitation of liability.",
-      "playbook_position": "Limitation of liability is not required. If the NDA includes one, flag it for review.",
-      "severity": "medium",
-      "needs_lawyer": true
     }
   ]
 }

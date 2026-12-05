@@ -18,7 +18,11 @@ All four standard exclusions required:
 
 #### Term
 
-Standard: 3 years from disclosure. Fallback: up to 5 years from disclosure. Maximum acceptable: 7 years from disclosure. Anything longer than 7 years is an issue. Trade secrets stay protected for as long as they remain trade secrets.
+- Standard: 3 years from disclosure.
+- More than 3 and up to 5 years: acceptable fallback. Low severity.
+- More than 5 and up to 7 years: medium severity. Needs a lawyer.
+- More than 7 years: high severity. Reject.
+- Trade secrets must stay protected for as long as they remain trade secrets. If the NDA lets trade-secret protection end with the term, that is a separate issue: medium severity, needs a lawyer
 
 #### Non-solicit
 
@@ -39,7 +43,9 @@ E.g., a bar on dealing with portfolio companies. Reject. Out of policy; needs a 
 
 #### Return or destroy
 
-30 days, with a carve-out for automatic backups and legal-hold copies.
+- Standard: 30 days, with a carve-out for automatic backups and legal-hold copies.
+- No carve-out for automatic backups or legal-hold copies: medium severity. Needs a lawyer.
+- A shorter deadline alone, with the carve-out in place: low severity.
 
 #### Assignment
 
@@ -51,7 +57,7 @@ Email notice effective on confirmation of receipt or the next business day.
 
 #### Limitation of liability and indemnification
 
-Not required in an NDA. Their absence is not an issue. If the NDA includes an indemnity or a limitation of liability, flag it for review.
+Not required in an NDA. Their absence is not an issue. If the NDA includes an indemnity or a limitation of liability; medium severity. Needs a lawyer.
 
 #### Acceptable as drafted
 
