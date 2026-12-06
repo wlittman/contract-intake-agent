@@ -57,7 +57,10 @@ Email notice effective on confirmation of receipt or the next business day.
 
 #### Limitation of liability and indemnification
 
-Not required in an NDA. Their absence is not an issue. If the NDA includes an indemnity or a limitation of liability; medium severity. Needs a lawyer.
+Not required in an NDA. Their absence is not an issue.
+- A standard disclaimer of warranties, accuracy, or reliance on the information is acceptable.
+- "No liability arising from the use of Confidential Information" language inside a no-warranty or as-is clause: low severity. It is ambiguous about breach, so suggest adding: "Nothing in this Section limits either Party's liability for breach of this Agreement."
+- Any indemnity, or any clear limit on liability for breach of the NDA's obligations: medium severity. Needs a lawyer.
 
 #### Acceptable as drafted
 
