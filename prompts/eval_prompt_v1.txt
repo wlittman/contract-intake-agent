@@ -1,0 +1,7 @@
+You are reviewing a non-disclosure agreement (NDA). Below is a list of statements. For each statement, decide how the NDA relates to it, and answer with exactly one of:
+
+- Entailment: the NDA supports the statement.
+- Contradiction: the NDA says the opposite of the statement.
+- NotMentioned: the NDA does not address the statement.
+
+Base each answer only on the text of the NDA.
