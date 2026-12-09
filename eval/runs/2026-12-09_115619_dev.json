@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-09_115619",
+  "model": "claude-haiku-5-5",
+  "prompt": "prompts/eval_prompt_v1.txt",
+  "split": "dev",
+  "correct": 56,
+  "total": 75,
+  "accuracy": 0.747,
+  "by_question": {
+    "Return of confidential information": {
+      "correct": 9,
+      "total": 15
+    },
+    "Permissible development of similar information": {
+      "correct": 15,
+      "total": 15
+    },
+    "Permissible post-agreement possession": {
+      "correct": 8,
+      "total": 15
+    },
+    "Inclusion of verbally conveyed information": {
+      "correct": 11,
+      "total": 15
+    },
+    "No solicitation": {
+      "correct": 13,
+      "total": 15
+    }
+  },
+  "tokens_in": 64351,
+  "tokens_out": 8050,
+  "skipped": [],
+  "mistakes": [
+    {
+      "nda_id": 1,
+      "statement": "Inclusion of verbally conveyed information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 5,
+      "statement": "Inclusion of verbally conveyed information",
+      "expected": "Contradiction",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 5,
+      "statement": "No solicitation",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 6,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Contradiction"
+    },
+    {
+      "nda_id": 11,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Contradiction"
+    },
+    {
+      "nda_id": 18,
+      "statement": "No solicitation",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 21,
+      "statement": "Return of confidential information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 21,
+      "statement": "Inclusion of verbally conveyed information",
+      "expected": "Entailment",
+      "got": "NotMentioned"
+    },
+    {
+      "nda_id": 22,
+      "statement": "Return of confidential information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 22,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Contradiction"
+    },
+    {
+      "nda_id": 23,
+      "statement": "Return of confidential information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 23,
+      "statement": "Inclusion of verbally conveyed information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 24,
+      "statement": "Return of confidential information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 24,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Contradiction"
+    },
+    {
+      "nda_id": 25,
+      "statement": "Return of confidential information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 25,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 26,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Contradiction"
+    },
+    {
+      "nda_id": 30,
+      "statement": "Return of confidential information",
+      "expected": "NotMentioned",
+      "got": "Entailment"
+    },
+    {
+      "nda_id": 30,
+      "statement": "Permissible post-agreement possession",
+      "expected": "NotMentioned",
+      "got": "Contradiction"
+    }
+  ],
+  "all_answers": {
+    "1": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Entailment",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "2": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Entailment",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "4": {
+      "Return of confidential information": "NotMentioned",
+      "Permissible development of similar information": "NotMentioned",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "5": {
+      "Return of confidential information": "NotMentioned",
+      "Permissible development of similar information": "NotMentioned",
+      "Permissible post-agreement possession": "NotMentioned",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "Entailment"
+    },
+    "6": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "8": {
+      "Return of confidential information": "NotMentioned",
+      "Permissible development of similar information": "NotMentioned",
+      "Permissible post-agreement possession": "NotMentioned",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "11": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "18": {
+      "Return of confidential information": "NotMentioned",
+      "Permissible development of similar information": "NotMentioned",
+      "Permissible post-agreement possession": "NotMentioned",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "Entailment"
+    },
+    "21": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Entailment",
+      "Inclusion of verbally conveyed information": "NotMentioned",
+      "No solicitation": "NotMentioned"
+    },
+    "22": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "23": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "NotMentioned",
+      "Permissible post-agreement possession": "Entailment",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "24": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "25": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Entailment",
+      "Inclusion of verbally conveyed information": "NotMentioned",
+      "No solicitation": "NotMentioned"
+    },
+    "26": {
+      "Return of confidential information": "NotMentioned",
+      "Permissible development of similar information": "NotMentioned",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "NotMentioned"
+    },
+    "30": {
+      "Return of confidential information": "Entailment",
+      "Permissible development of similar information": "Entailment",
+      "Permissible post-agreement possession": "Contradiction",
+      "Inclusion of verbally conveyed information": "Entailment",
+      "No solicitation": "Entailment"
+    }
+  }
+}

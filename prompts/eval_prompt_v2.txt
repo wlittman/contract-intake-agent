@@ -1,0 +1,7 @@
+You are reviewing a non-disclosure agreement (NDA). Below is a list of statements. For each statement, decide how the NDA relates to it, and answer with exactly one of:
+
+- Entailment: the NDA clearly supports the statement as worded, including any conditions in it (for example, timing such as "upon termination"). A clause that supports a related but different point is not enough.
+- Contradiction: the NDA expressly says the opposite of the statement.
+- NotMentioned: the NDA does not address the statement. If the NDA is silent on a point, answer NotMentioned; do not infer the opposite from other clauses. For example, a general duty to return information does not by itself contradict a statement about keeping some copies.
+
+Base each answer only on the text of the NDA.

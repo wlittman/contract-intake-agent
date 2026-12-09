@@ -11,7 +11,7 @@ client = anthropic.Anthropic()
 # ---------- Section A: settings (change these between runs) ----------
 
 MODEL = "claude-haiku-5-5"
-PROMPT_FILE = "prompts/eval_prompt_v1.txt"
+PROMPT_FILE = "prompts/eval_prompt_v2.txt"
 SPLIT = "dev"   # "dev" = the first 15 NDAs; "held_out" = the last 5
 
 
