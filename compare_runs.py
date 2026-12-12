@@ -3,8 +3,8 @@
 import json
 
 # Two VARIABLES holding STRINGS: the paths of the two run files to compare.
-RUN_A = "eval/runs/2026-12-08_121148_dev.json" # put own file names here
-RUN_B = "eval/runs/2026-12-09_115619_dev.json"
+RUN_A = "eval/runs/2026-12-09_131755_dev.json" # put own file names here
+RUN_B = "eval/runs/2026-12-11_120724_dev.json"
 
 # READ two files, each into a DICTIONARY: a for the first run, b for the second.
 with open(RUN_A) as f:
