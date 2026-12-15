@@ -58,3 +58,23 @@ def list_contracts():
 
     # Drive answers with a dictionary. The list of files is under the label "files".
     return results.get("files", [])          # .get gives [] (an empty list) if there are no files
+
+
+
+def read_contract(file_id):
+    # Read one file's text. Handles Google Docs and plain text files.
+    drive = get_drive()
+    info = drive.files().get(fileId=file_id, fields="name, mimeType").execute()
+
+    if info["mimeType"] == "application/vnd.google-apps.document":
+        # A Google Doc: ask Drive to export it as plain text.
+        data = drive.files().export(fileId=file_id, mimeType="text/plain").execute()
+    elif info["mimeType"] == "text/plain":
+        # A plain text file: download it as it is.
+        data = drive.files().get_media(fileId=file_id).execute()
+    else:
+        # A format this agent does not read, such as Word or PDF.
+        return None
+
+    # Drive hands back raw bytes; turn them into text.
+    return data.decode("utf-8", errors="replace")
