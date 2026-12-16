@@ -178,6 +178,9 @@ def record_decision(decision):
 messages = [{"role": "user", "content": "Process the Contract Intake folder now."}]
 finished = False
 
+# The agent loop. Claude asks for one tool; my code runs it; the result goes back; repeat.
+# It stops when Claude says it is done (end_turn) or after MAX_STEPS, whichever comes first.
+# This section RUNS (lines at the left edge). Sections C and D only DEFINE.
 for step in range(1, MAX_STEPS + 1):
     response = client.messages.create(
         model=MODEL,
