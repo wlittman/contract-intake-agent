@@ -3,7 +3,7 @@
 import json
 
 # A VARIABLE holding a NUMBER: the id of the NDA to read. Change it, save, and run again.
-NDA_ID = 21    # change this to the id of the NDA you want to read
+NDA_ID = 4    # change this to the id of the NDA you want to read
 
 # READ the test set into a DICTIONARY.
 with open("eval/test_set.json") as f:

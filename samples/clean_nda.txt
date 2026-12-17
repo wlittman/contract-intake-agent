@@ -1,0 +1,27 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement is made between Fernway, Inc. and Blue Harbor Analytics, Inc. (each a "Party").
+
+1. Purpose. The Parties wish to share information to evaluate a possible business relationship (the "Purpose").
+
+2. Confidential Information. "Confidential Information" means information disclosed by one Party to the other, in writing, orally, or by any other means, that is marked confidential or that a reasonable person would understand to be confidential given its nature and the circumstances of disclosure. No marking or written confirmation of oral disclosures is required.
+
+3. Exclusions. Confidential Information does not include information that (a) is or becomes publicly available through no fault of the recipient; (b) was known to the recipient before disclosure; (c) is received from a third party without restriction; or (d) is independently developed by the recipient without use of the Confidential Information.
+
+4. Obligations. Each Party will use the other's Confidential Information only for the Purpose and will protect it with at least reasonable care.
+
+5. Compelled Disclosure. A Party may disclose Confidential Information if required by law, after giving the other Party prompt notice and reasonable cooperation.
+
+6. Term. Each Party's obligations last three (3) years from the date of each disclosure, except that trade secrets remain protected for as long as they remain trade secrets.
+
+7. Return or Destruction. Within thirty (30) days of a written request, each Party will return or destroy the other's Confidential Information, except for copies in automatic backup systems and copies kept under a legal hold, which remain subject to this Agreement.
+
+8. No License; As Is. No license is granted under this Agreement. Confidential Information is provided as is, without warranty.
+
+9. Assignment. Neither Party may assign this Agreement without the other's consent, which will not be unreasonably withheld.
+
+10. Notices. Notices may be given by email and are effective on confirmation of receipt or on the next business day.
+
+11. Remedies. Each Party may seek injunctive relief for a breach of this Agreement.
+
+12. Governing Law. This Agreement is governed by the laws of the State of New York.
